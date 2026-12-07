@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ChikoPedia membantu kamu menemukan 30+ website pilihan untuk belajar, bekerja, berkarya, dan kebutuhan digital sehari-hari.">
+<meta name="theme-color" content="#090e1d">
+<meta property="og:title" content="ChikoPedia — Temukan Website Andalanmu">
+<meta property="og:description" content="Direktori website pilihan untuk belajar, produktivitas, desain, AI, teknologi, hiburan, dan utilitas.">
+<title>ChikoPedia — Temukan Website Andalanmu</title>
+<style>
+:root{--bg:#090e1d;--panel:#111a30;--text:#f4f7ff;--muted:#aab6d1;--line:rgba(255,255,255,.11);--purple:#8065ff;--cyan:#42dce5;--pink:#ff79b4;--shadow:0 18px 55px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#8065ff35,transparent 35%),radial-gradient(ellipse at 95% 20%,#42dce525,transparent 30%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1160px,calc(100% - 34px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#090e1ddc;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.24rem;letter-spacing:-.5px}.logo{width:39px;height:39px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--purple),var(--cyan));box-shadow:0 7px 24px #8065ff66;color:white;font-size:1.3rem}.brand em{font-style:normal;color:var(--cyan)}nav{display:flex;gap:22px;color:var(--muted);font-size:.9rem}nav a:hover{color:white}.navbtn{border:1px solid var(--line);border-radius:11px;padding:9px 12px;background:#ffffff0a;color:white;cursor:pointer}
+.hero{padding:78px 0 42px;text-align:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid #8065ff77;background:#8065ff1c;color:#d5cdff;padding:8px 13px;border-radius:99px;font-size:.8rem;font-weight:750;letter-spacing:.5px}.dot{width:7px;height:7px;background:#5cf0c4;border-radius:50%;box-shadow:0 0 12px #5cf0c4}.hero h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.04;letter-spacing:-3px;margin:22px auto 17px;max-width:900px}.grad{background:linear-gradient(100deg,#b5a4ff,#62e2ec 55%,#ff83bd);background-clip:text;color:transparent}.hero p{max-width:670px;margin:auto;color:var(--muted);line-height:1.75;font-size:1.05rem}.search{max-width:700px;margin:30px auto 0;display:flex;gap:10px;align-items:center;padding:9px 10px 9px 17px;border:1px solid var(--line);background:#111a30e8;border-radius:17px;box-shadow:var(--shadow)}.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;padding:10px 0}.search input::placeholder{color:#8290aa}.primary{border:0;border-radius:11px;padding:12px 17px;background:linear-gradient(135deg,var(--purple),#438de0);color:white;font-weight:800;cursor:pointer}.stats{display:flex;justify-content:center;gap:35px;margin:28px 0 0;color:var(--muted);font-size:.85rem}.stats strong{display:block;color:white;font-size:1.15rem}
+main{padding:25px 0 75px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:26px 0 18px}.sectionhead h2{margin:0 0 5px;font-size:1.55rem;letter-spacing:-.6px}.sectionhead p{margin:0;color:var(--muted);font-size:.92rem}.muted{color:var(--muted)}.filters{display:flex;gap:9px;overflow:auto;padding:4px 0 15px}.chip{white-space:nowrap;border:1px solid var(--line);background:#111a30;color:#bdc8df;padding:9px 14px;border-radius:99px;cursor:pointer}.chip.active,.chip:hover{background:linear-gradient(135deg,#7657f2,#367fc8);color:white;border-color:transparent}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,#18243ff2,#0f172af2);padding:19px;transition:.22s}.card:hover{transform:translateY(-4px);border-color:#8b7aff88;box-shadow:0 18px 35px #0004}.cardtop{display:flex;justify-content:space-between;align-items:center}.siteicon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#8065ff22;border:1px solid var(--line);font-size:1.4rem}.fav{border:0;background:none;color:#8591aa;font-size:1.35rem;cursor:pointer}.fav.on{color:#ff79b4}.card h3{margin:14px 0 6px;font-size:1.05rem}.card p{margin:0 0 16px;color:var(--muted);font-size:.88rem;line-height:1.55;min-height:42px}.cardbottom{display:flex;align-items:center;justify-content:space-between;gap:8px}.tag{font-size:.74rem;color:#c3d0eb;background:#ffffff0b;border:1px solid var(--line);padding:6px 9px;border-radius:8px}.visit{font-size:.84rem;color:#8eeaf0;font-weight:800}.empty{display:none;text-align:center;padding:45px;border:1px dashed var(--line);border-radius:18px;color:var(--muted)}
+.band{margin:62px 0 0;padding:34px;border:1px solid #8065ff66;border-radius:24px;background:linear-gradient(110deg,#6d4de52a,#1cc8d82a);display:flex;justify-content:space-between;align-items:center;gap:20px}.band h2{margin:0 0 8px}.band p{margin:0;color:var(--muted);line-height:1.65}.band a{background:white;color:#121a30;padding:12px 17px;border-radius:11px;font-weight:850;white-space:nowrap}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.feature,.pricecard,.info{border:1px solid var(--line);border-radius:18px;background:#111a30;padding:21px}.feature .emoji{font-size:1.5rem}.feature h3{margin:10px 0 6px}.feature p,.info p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.65}
+.pricing{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}.pricecard{position:relative}.pricecard.highlight{border-color:#8065ff99;background:linear-gradient(145deg,#29204e,#111a30)}.price{font-size:2rem;font-weight:900;margin:14px 0 5px}.price small{font-size:.85rem;color:var(--muted);font-weight:500}.pricecard ul{padding-left:19px;color:var(--muted);line-height:1.9;font-size:.9rem}.pricecard .primary{display:inline-block;margin-top:8px}
+.info{margin-top:16px}.info h3{margin:0 0 9px}.info a{color:#8eeaf0;text-decoration:underline}.notice{font-size:.82rem;color:var(--muted);line-height:1.6;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:27px 0 36px;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot strong{color:white}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}nav{gap:13px;font-size:.82rem}}@media(max-width:620px){.nav{height:64px}nav{display:none}.hero{padding:52px 0 28px}.hero h1{letter-spacing:-1.7px}.stats{gap:18px}.grid,.features,.pricing{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}.band{align-items:flex-start;flex-direction:column;padding:25px}.band a{width:100%;text-align:center}.card p{min-height:0}}
+.light{--bg:#f3f6ff;--text:#17213b;--muted:#64708b;--line:rgba(22,35,65,.13);background:radial-gradient(ellipse at 12% 0%,#dcd5ff,transparent 36%),radial-gradient(ellipse at 95% 18%,#d1f8fb,transparent 30%),var(--bg)}.light header{background:#f3f6ffdc}.light .search,.light .card,.light .feature,.light .pricecard,.light .info,.light .chip{background:#fff}.light .search input{color:#17213b}.light .stats strong{color:#17213b}.light .navbtn{color:#17213b;background:white}.light .tag{color:#586782}</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><span class="logo">✦</span><span>Chiko<em>Pedia</em></span></a>
+<nav><a href="#direktori">Direktori</a><a href="#fitur">Keunggulan</a><a href="#premium">Paket</a><a href="#tentang">Tentang</a></nav>
+<button class="navbtn" id="theme" aria-label="Ganti tema">☀️ Tema</button>
+</div></header>
+<section class="hero wrap" id="top">
+<div class="eyebrow"><span class="dot"></span> DIREKTORI DIGITAL PILIHAN</div>
+<h1>Satu tempat untuk<br><span class="grad">menemukan hal hebat.</span></h1>
+<p>Temukan website pilihan untuk belajar, bekerja, berkreasi, dan menyelesaikan kebutuhan sehari-hari. Praktis, terkurasi, dan mudah dijelajahi.</p>
+<div class="search"><span>⌕</span><input id="q" type="search" placeholder="Cari website atau kebutuhanmu..." aria-label="Cari website"><button class="primary" id="searchBtn">Cari</button></div>
+<div class="stats"><div><strong id="total">30+</strong>Website pilihan</div><div><strong>7</strong>Kategori</div><div><strong>Gratis</strong>Untuk dijelajahi</div></div>
+</section>
+<main class="wrap">
+<section id="direktori">
+<div class="sectionhead"><div><h2>Jelajahi direktori</h2><p>Pilih kategori atau cari website yang kamu butuhkan.</p></div><span class="muted" id="count">30 website</span></div>
+<div class="filters" id="filters"></div><div class="grid" id="grid"></div><div class="empty" id="empty">🔎<br><b>Website belum ditemukan</b><p>Coba kata kunci atau kategori lain.</p></div>
+</section>
+<section id="fitur" style="padding-top:48px">
+<div class="sectionhead"><div><h2>Dibuat untuk memudahkanmu</h2><p>Fitur sederhana agar menemukan layanan digital lebih cepat.</p></div></div>
+<div class="features">
+<div class="feature"><div class="emoji">⚡</div><h3>Temukan lebih cepat</h3><p>Pencarian dan kategori membantu menyaring daftar sesuai kebutuhan.</p></div>
+<div class="feature"><div class="emoji">♥️</div><h3>Simpan favorit</h3><p>Tandai website yang sering kamu gunakan. Favorit tersimpan di browser perangkatmu.</p></div>
+<div class="feature"><div class="emoji">🌗</div><h3>Nyaman di semua layar</h3><p>Tampilan responsif dengan pilihan tema gelap dan terang.</p></div>
+</div></section>
+<section id="premium" style="padding-top:48px">
+<div class="sectionhead"><div><h2>Paket ChikoPedia</h2><p>Harga konsep untuk menguji minat. Tidak ada pembayaran otomatis di halaman ini.</p></div></div>
+<div class="pricing">
+<div class="pricecard"><span class="tag">MULAI DI SINI</span><h3>Basic</h3><div class="price">Gratis</div><p class="muted">Akses direktori publik ChikoPedia.</p><ul><li>30 website pilihan</li><li>Pencarian dan filter kategori</li><li>Simpan favorit lokal</li><li>Mode gelap dan terang</li></ul></div>
+<div class="pricecard highlight"><span class="tag">KONSEP PAKET TAMBAHAN</span><h3>Plus</h3><div class="price">Rp7.000 <small>/ sekali bayar (usulan)</small></div><p class="muted">Rencana konten ekstra yang sedang disiapkan.</p><ul><li>Koleksi rekomendasi tambahan</li><li>Panduan penggunaan alat digital</li><li>Daftar pilihan untuk belajar dan kerja</li><li>Pembaruan koleksi berkala (jika tersedia)</li></ul><p class="notice">Paket Plus belum aktif dan belum dapat dibeli. Jangan melakukan transfer sebelum ada pengumuman resmi dan kanal pembayaran yang aman.</p></div>
+</div>
+</section>
+<section id="tentang" style="padding-top:48px">
+<div class="sectionhead"><div><h2>Tentang ChikoPedia</h2><p>Direktori independen untuk semua kalangan.</p></div></div>
+<div class="info"><h3>Temukan. Pelajari. Kembangkan.</h3><p>ChikoPedia mengumpulkan tautan menuju layanan digital yang mungkin berguna untuk pendidikan, produktivitas, desain, AI, hiburan, teknologi, dan utilitas. ChikoPedia tidak memiliki atau mengoperasikan layanan pihak ketiga yang tercantum. Ketersediaan, harga, dan fitur layanan dapat berubah sewaktu-waktu.</p></div>
+<div class="info"><h3>Kontak & saran website</h3><p>Ingin mengusulkan website atau melaporkan tautan yang bermasalah? Hubungi pengelola melalui email: <a href="mailto:EMAIL_PENGELOLA">EMAIL_PENGELOLA</a>. Ganti alamat contoh ini sebelum website dipublikasikan.</p></div>
+<div class="info"><h3>Privasi singkat</h3><p>Versi ini tidak memiliki akun, formulir pengumpulan data, atau sistem pembayaran. Fitur favorit disimpan di penyimpanan lokal browser. Saat membuka tautan eksternal, kamu akan mengunjungi situs pihak ketiga yang memiliki kebijakan privasi sendiri.</p></div>
+<div class="info"><h3>Ketentuan penggunaan</h3><p>Gunakan tautan secara bijak dan periksa ketentuan masing-masing layanan. Logo, nama, dan merek pada daftar merupakan milik pemiliknya. Penyebutan bukan berarti dukungan atau afiliasi resmi.</p></div>
+</section>
+<section class="band"><div><h2>Punya website rekomendasi?</h2><p>Bantu ChikoPedia jadi lebih berguna dengan mengusulkan situs pilihanmu.</p></div><a href="mailto:EMAIL_PENGELOLA?subject=Saran%20Website%20ChikoPedia">Kirim rekomendasi ↗</a></section>
+</main>
+<footer><div class="wrap foot"><div><strong>✦ ChikoPedia</strong><br>Temukan. Pelajari. Kembangkan.</div><div>© <span id="year"></span> ChikoPedia · Direktori independen</div></div></footer>
+<script>
+const sites=[
+["Google","https://www.google.com","Produktivitas","🔎","Mesin pencari untuk menemukan informasi dari seluruh web."],
+["Google Drive","https://drive.google.com","Produktivitas","☁️","Simpan, kelola, dan bagikan file secara online."],
+["Notion","https://www.notion.so","Produktivitas","📝","Atur catatan, tugas, dan proyek dalam satu workspace."],
+["Trello","https://trello.com","Produktivitas","📌","Kelola pekerjaan dengan papan dan kartu visual."],
+["Todoist","https://todoist.com","Produktivitas","✅","Buat daftar tugas dan atur kegiatan harian."],
+["Khan Academy","https://www.khanacademy.org","Pendidikan","🎓","Belajar berbagai mata pelajaran melalui materi dan latihan."],
+["Coursera","https://www.coursera.org","Pendidikan","📚","Temukan kursus online dari universitas dan institusi."],
+["Duolingo","https://www.duolingo.com","Pendidikan","🦉","Berlatih bahasa melalui pelajaran singkat interaktif."],
+["Google Scholar","https://scholar.google.com","Pendidikan","🔬","Cari artikel ilmiah, jurnal, dan publikasi akademik."],
+["W3Schools","https://www.w3schools.com","Teknologi","💻","Pelajari HTML, CSS, JavaScript, Python, dan teknologi web."],
+["freeCodeCamp","https://www.freecodecamp.org","Teknologi","👨‍💻","Belajar pemrograman melalui kurikulum dan proyek praktik."],
+["GitHub","https://github.com","Teknologi","🐙","Simpan kode dan berkolaborasi dalam proyek perangkat lunak."],
+["CodePen","https://codepen.io","Teknologi","🧪","Eksperimen dan bagikan kreasi HTML, CSS, serta JavaScript."],
+["Canva","https://www.canva.com","Desain","🎨","Buat presentasi, poster, konten sosial media, dan desain."],
+["Figma","https://www.figma.com","Desain","🖌️","Rancang antarmuka dan prototipe secara kolaboratif."],
+["Photopea","https://www.photopea.com","Desain","🖼️","Editor gambar berbasis browser dengan dukungan banyak format."],
+["Remove.bg","https://www.remove.bg","Desain","✂️","Hapus latar belakang foto secara otomatis."],
+["ChatGPT","https://chatgpt.com","AI","🤖","Asisten AI untuk belajar, menulis, merangkum, dan bertukar ide."],
+["Google Gemini","https://gemini.google.com","AI","✨","Asisten AI Google untuk eksplorasi ide dan produktivitas."],
+["Perplexity","https://www.perplexity.ai","AI","🧭","Mesin pencari berbantuan AI dengan jawaban bersumber."],
+["Claude","https://claude.ai","AI","🪄","Asisten AI untuk membantu analisis, penulisan, dan ide."],
+["YouTube","https://www.youtube.com","Hiburan","▶️","Temukan video edukasi, hiburan, musik, dan tutorial."],
+["Spotify","https://open.spotify.com","Hiburan","🎧","Dengarkan musik, podcast, dan berbagai konten audio."],
+["Pinterest","https://www.pinterest.com","Hiburan","📌","Jelajahi inspirasi visual, ide kreatif, dan koleksi gambar."],
+["Twitch","https://www.twitch.tv","Hiburan","🎮","Tonton siaran langsung game dan komunitas kreator."],
+["iLovePDF","https://www.ilovepdf.com","Utilitas","📄","Gabungkan, pisahkan, kompres, dan konversi dokumen PDF."],
+["Smallpdf","https://smallpdf.com","Utilitas","🗂️","Gunakan alat online untuk mengelola dan mengonversi PDF."],
+["TinyPNG","https://tinypng.com","Utilitas","🧩","Kompres gambar PNG, JPEG, dan WebP."],
+["DeepL","https://www.deepl.com/translator","Utilitas","🌐","Terjemahkan teks dan dokumen ke berbagai bahasa."],
+["Internet Archive","https://archive.org","Pendidikan","🏛️","Jelajahi koleksi digital buku, film, audio, dan arsip."]
+];
+const cats=["Semua","Pendidikan","Produktivitas","Desain","AI","Hiburan","Teknologi","Utilitas"];let active="Semua",query="",favs=JSON.parse(localStorage.getItem("chikopedia-favs")||"[]");
+const grid=document.querySelector("#grid"),filters=document.querySelector("#filters");
+function renderFilters(){filters.innerHTML=cats.map(c=>`<button class="chip ${active===c?"active":""}" data-cat="${c}">${c}</button>`).join("");filters.querySelectorAll("button").forEach(b=>b.onclick=()=>{active=b.dataset.cat;renderFilters();render()})}
+function render(){let list=sites.filter(s=>(active==="Semua"||s[2]===active)&&s.join(" ").toLowerCase().includes(query.toLowerCase()));grid.innerHTML=list.map(s=>`<article class="card"><div class="cardtop"><div class="siteicon">${s[3]}</div><button class="fav ${favs.includes(s[0])?"on":""}" data-fav="${s[0]}" aria-label="Simpan favorit">${favs.includes(s[0])?"♥":"♡"}</button></div><h3>${s[0]}</h3><p>${s[4]}</p><div class="cardbottom"><span class="tag">${s[2]}</span><a class="visit" href="${s[1]}" target="_blank" rel="noopener noreferrer">Kunjungi ↗</a></div></article>`).join("");document.querySelector("#count").textContent=`${list.length} website`;grid.style.display=list.length?"grid":"none";document.querySelector("#empty").style.display=list.length?"none":"block";grid.querySelectorAll("[data-fav]").forEach(b=>b.onclick=()=>{let n=b.dataset.fav;favs=favs.includes(n)?favs.filter(x=>x!==n):[...favs,n];localStorage.setItem("chikopedia-favs",JSON.stringify(favs));render()})}
+document.querySelector("#q").addEventListener("input",e=>{query=e.target.value;render()});document.querySelector("#searchBtn").onclick=()=>{query=document.querySelector("#q").value;render()};
+document.querySelector("#theme").onclick=()=>{document.body.classList.toggle("light");document.querySelector("#theme").textContent=document.body.classList.contains("light")?"🌙 Tema":"☀️ Tema";localStorage.setItem("chikopedia-theme",document.body.classList.contains("light")?"light":"dark")};
+if(localStorage.getItem("chikopedia-theme")==="light"){document.body.classList.add("light");document.querySelector("#theme").textContent="🌙 Tema"}
+document.querySelector("#total").textContent=sites.length+"+";document.querySelector("#year").textContent=new Date().getFullYear();renderFilters();render();
+</script>
+</body></html>
